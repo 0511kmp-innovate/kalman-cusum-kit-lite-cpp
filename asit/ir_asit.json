@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "012-adaptive-kalman-filter-and-cusum",
+  "repoNumber": 12,
+  "stack": "cpp",
+  "edition": "lite",
+  "pipelineStages": [
+    "State-space model",
+    "Kalman kernels",
+    "adaptive noise",
+    "CUSUM detector"
+  ],
+  "verificationStrategy": "Reference trajectories; numerical stability; simulated drift/noise tests",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
